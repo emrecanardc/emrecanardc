@@ -23,7 +23,7 @@
 
 ### 👨‍💻 Hakkımda
 
-* 🔭 **Odak Alanlarım:** Cross-platform mobil uygulamalar (**Flutter & Dart**), **Supabase / PostgreSQL** tabanlı gerçek zamanlı backend mimarileri, **C# / WPF** masaüstü yazılımları ve **Python** otomasyon/bot sistemleri.
+* 🔭 **Odak Alanlarım:** Cross-platform mobil uygulamalar (**Flutter & Dart**), **Supabase / PostgreSQL** tabanlı gerçek zamanlı backend mimarileri, **C# / WPF** masaüstü yazılımları ve **Python** otomasyon sistemleri.
 * 📱 **Mağaza & Yayın Deneyimi:** App Store Connect (iOS & macOS), Google Play (`.aab`), Windows kurulum paketleri (`.exe`) ve web dağıtım süreçlerini baştan sona yönetiyorum.
 * ⚡ **Mühendislik Yaklaşımım:** Temiz katmanlı mimari (Riverpod, GoRouter, Repository Pattern), performans optimizasyonu, otomatik test altyapıları ve kullanıcı deneyimi odaklı modern arayüzler.
 
@@ -40,8 +40,6 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
@@ -54,12 +52,8 @@
 | :--- | :--- | :--- |
 | 🎓 **[Sınıf360](https://apps.apple.com/ye/app/s%C4%B1n%C4%B1f360/id6805596430)** | İlkokul, ortaokul, lise ve üniversite (AKTS) müfredatına yönelik **App Store'da yayında** eğitim ve sınav hazırlık platformu. | `Flutter` `Supabase` `iOS / macOS / Windows` |
 | 📦 **Stocado** | E-ticaret ve lojistik süreçleri için kargo takibi, tarife motoru, sipariş ve stok yönetim mobil uygulaması. | `Flutter` `REST API` `QA & Performance` |
-| 🏠 **Evdas / Hesaplaş** | Konut, apart yönetimi, ortak gider paylaşımı, bütçe/abonelik ve hatırlatıcı takibi sunan mobil ve masaüstü yönetim paketi. | `Flutter` `Supabase` `C# .NET` |
-| 🖥️ **SmartBoardLock** | Akıllı tahtalar için güvenlik kilidi, öğretmen mobil kontrol uygulaması ve web yönetim paneli. | `Flutter Web & Mobile` `C#` `Nginx` |
-| 🎮 **MacStreamHub** | Uzak masaüstü / oyun akışı (Sunshine/Moonlight), sanal gamepad (`ViGEmBus`) ve sistem güç yönetimi aracı. | `Python` `Windows API` `Automation` |
-| 🛒 **BursaTarımMarket** | Yerel tarım, meyve ve fidan ürünleri için modern, hızlı arama ve kategori filtrelemeli mobil ürün vitrini. | `Flutter` `Riverpod` `GoRouter` |
-| 🤖 **Telegram Suite & Tools** | Medya galeri arayüzü, uzaktan sistem köprüsü (`Telegram_Bridge`), medya yedekleme ve `AntigravityManager` profil yöneticisi. | `Python` `C# WPF` `Telegram API` |
-| 🏛️ **Kulupi & Planlayıcı** | Üniversite kulüp feed/etkinlik platformu ve haftalık verimlilik planlayıcı web/mobil uygulamaları. | `Flutter` `Supabase` `Web` |
+| 🏠 **Hesaplaş** | Konut, apart yönetimi, ortak gider paylaşımı, bütçe/abonelik ve hatırlatıcı takibi sunan mobil ve masaüstü yönetim paketi. | `Flutter` `Supabase` `C# .NET` |
+| 🖥️ **SmartBoardLock** | Akıllı tahtalar için güvenlik kilidi, öğretmen mobil kontrol uygulaması ve web yönetim paneli. | `Flutter Web & Mobile` `C# .NET` |
 
 ---
 
