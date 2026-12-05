@@ -67,3 +67,16 @@ Fikir aşamasından veri tabanı tasarımına, arayüz geliştirmeden **App Stor
 * **Temiz & Sürdürülebilir Mimari:** Katmanlı yapı (`core`, `data`, `features`), test edilebilir iş mantığı ve yeniden kullanılabilir bileşenler.
 * **Uçtan Uca Teslimat:** Yalnızca kod yazmak değil; mağaza görselleri, imzalama anahtarları, performans profillemesi ve canlı yayın takibi dahil tam ürün teslimi.
 * **Ölçülebilir Kalite:** Birim, widget ve entegrasyon testleriyle geriye dönük hata riskini en aza indiren geliştirme disiplini.
+
+---
+
+### 📬 İletişim (Contact)
+
+<div align="center">
+  <a href="mailto:emrecanardc.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-emrecanardc.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="mailto:emrecanardc@icloud.com">
+    <img src="https://img.shields.io/badge/iCloud-emrecanardc%40icloud.com-3693F3?style=for-the-badge&logo=icloud&logoColor=white" alt="iCloud" />
+  </a>
+</div>
