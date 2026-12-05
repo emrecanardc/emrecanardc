@@ -1,75 +1,69 @@
 <div align="center">
+  <img src="./banner.svg" alt="Emre Can Ardıç — Banner" width="100%" />
+</div>
 
-<!-- Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Merhaba%2C+ben+Emre+Can+Ard%C4%B1%C3%A7+%F0%9F%91%8B;Mobile+%26+Desktop+Developer+(Flutter+%C2%B7+C%23+.NET);Python+Automation+%26+Backend+Engineer+%E2%9A%A1" alt="Typing SVG" />
+<br/>
 
-<p align="center">
-  <b>Eskişehir, Türkiye</b> merkezli <b>Mobil, Masaüstü ve Otomasyon Geliştiricisi</b>.<br/>
-  Fikirden mağaza yayınına kadar uçtan uca ürünler; Flutter ile çapraz platform uygulamalar, Python ile otomasyon sistemleri ve C#/.NET ile masaüstü araçları geliştiriyorum.
-</p>
-
-<p align="center">
+<div align="center">
   <a href="https://apps.apple.com/ye/app/s%C4%B1n%C4%B1f360/id6805596430">
-    <img src="https://img.shields.io/badge/App_Store-S%C4%B1n%C4%B1f360-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Sınıf360 App Store" />
+    <img src="https://img.shields.io/badge/App_Store-S%C4%B1n%C4%B1f360_Yay%C4%B1nda-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Sınıf360 App Store" />
   </a>
-  <a href="https://github.com/emrecanardc">
-    <img src="https://img.shields.io/badge/GitHub-emrecanardc-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
+  <img src="https://img.shields.io/badge/ESOG%C3%9C-Matematik_%26_Bilgisayar_Bilimleri-1E293B?style=for-the-badge" alt="ESOGÜ" />
+  <img src="https://img.shields.io/badge/Eski%C5%9Fehir-T%C3%BCrkiye-0F766E?style=for-the-badge" alt="Konum" />
 </div>
 
 ---
 
-### 👨‍💻 Hakkımda
+### 📋 Özgeçmiş Özeti (Profile)
 
-* 🔭 **Odak Alanlarım:** Cross-platform mobil uygulamalar (**Flutter & Dart**), **Supabase / PostgreSQL** tabanlı gerçek zamanlı backend mimarileri, **C# / WPF** masaüstü yazılımları ve **Python** otomasyon sistemleri.
-* 📱 **Mağaza & Yayın Deneyimi:** App Store Connect (iOS & macOS), Google Play (`.aab`), Windows kurulum paketleri (`.exe`) ve web dağıtım süreçlerini baştan sona yönetiyorum.
-* ⚡ **Mühendislik Yaklaşımım:** Temiz katmanlı mimari (Riverpod, GoRouter, Repository Pattern), performans optimizasyonu, otomatik test altyapıları ve kullanıcı deneyimi odaklı modern arayüzler.
+**Eskişehir Osmangazi Üniversitesi — Matematik ve Bilgisayar Bilimleri** 4. sınıf öğrencisiyim. Matematiksel modelleme ve algoritmik düşünce altyapısını modern yazılım mühendisliği ile birleştirerek; **mobil (iOS / Android)**, **masaüstü (macOS / Windows)** ve **web** platformları için uçtan uca ürünler geliştiriyorum.
 
----
-
-### 🛠️ Teknoloji Yığını
-
-<div align="center">
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+Fikir aşamasından veri tabanı tasarımına, arayüz geliştirmeden **App Store / Google Play** mağaza yayınına kadar tüm ürün yaşam döngüsünü tek başıma veya ekip içinde yönetebiliyorum.
 
 ---
 
-### 🚀 Öne Çıkan Projelerim
+### 🎓 Eğitim (Education)
 
-| Proje | Açıklama | Teknolojiler |
+| Kurum | Fakülte / Bölüm | Dönem |
 | :--- | :--- | :--- |
-| 🎓 **[Sınıf360](https://apps.apple.com/ye/app/s%C4%B1n%C4%B1f360/id6805596430)** | İlkokul, ortaokul, lise ve üniversite (AKTS) müfredatına yönelik **App Store'da yayında** eğitim ve sınav hazırlık platformu. | `Flutter` `Supabase` `iOS / macOS / Windows` |
-| 📦 **Stocado** | E-ticaret ve lojistik süreçleri için kargo takibi, tarife motoru, sipariş ve stok yönetim mobil uygulaması. | `Flutter` `REST API` `QA & Performance` |
-| 🏠 **Hesaplaş** | Konut, apart yönetimi, ortak gider paylaşımı, bütçe/abonelik ve hatırlatıcı takibi sunan mobil ve masaüstü yönetim paketi. | `Flutter` `Supabase` `C# .NET` |
-| 🖥️ **SmartBoardLock** | Akıllı tahtalar için güvenlik kilidi, öğretmen mobil kontrol uygulaması ve web yönetim paneli. | `Flutter Web & Mobile` `C# .NET` |
+| **Eskişehir Osmangazi Üniversitesi (ESOGÜ)** | Fen Fakültesi · **Matematik ve Bilgisayar Bilimleri** (Örgün Öğretim) | `2022 – Devam Ediyor (4. Sınıf)` |
 
 ---
 
-### 📊 GitHub İstatistikleri
+### 🚀 Geliştirdiğim Ürünler & Projeler
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=emrecanardc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emrecanardc&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-</div>
+#### 🎓 [Sınıf360](https://apps.apple.com/ye/app/s%C4%B1n%C4%B1f360/id6805596430) — *Canlı Yayın (App Store)*
+* İlkokul, ortaokul, lise ve üniversite (AKTS) müfredatına yönelik çoklu platform eğitim ve sınav hazırlık uygulaması.
+* **Kapsam:** Çapraz platform arayüz (**Flutter**), gerçek zamanlı veri yönetimi (**Supabase**), App Store Connect API ile otomatik derleme ve iOS / macOS / Windows yayın süreçleri.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=emrecanardc&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+#### 📦 Stocado — *Kargo, Lojistik & Stok Yönetimi*
+* E-ticaret satıcıları ve lojistik operasyonları için kargo takibi, tarife hesaplama motoru ve sipariş yönetim sistemi.
+* **Kapsam:** **Flutter** mobil istemci, **REST API** entegrasyonları, canlı API veri doğrulama ve otomatik QA/Performans test altyapısı.
+
+#### 🏠 Hesaplaş — *Konut, Apart & Ortak Finans Yönetimi*
+* Apartlar, öğrenci konutları ve ortak yaşam alanları için kira/aidat, ortak gider paylaşımı, bütçe ve abonelik takip uygulaması.
+* **Kapsam:** **Flutter** mobil uygulama, **Supabase** gerçek zamanlı senkronizasyon, **C# .NET** masaüstü yönetim aracı.
+
+#### 🖥️ SmartBoardLock — *Akıllı Tahta Güvenlik & Yönetim Sistemi*
+* Eğitim kurumlarındaki akıllı tahtalar için kilit güvenliği, öğretmen mobil kontrolü ve merkezi yönetim paneli.
+* **Kapsam:** **Flutter** (Web Admin & Öğretmen Mobil Uygulaması) ve **C# .NET** sistem istemcisi.
 
 ---
 
-<div align="center">
-  <i>💡 Yeni mobil uygulama, masaüstü aracı veya otomasyon fikirleri üzerinde sürekli üretmeye devam ediyorum.</i>
-</div>
+### 🛠️ Teknik Yetkinlikler (Tech Stack)
+
+| Alan | Teknolojiler & Araçlar |
+| :--- | :--- |
+| **Mobil & Çapraz Platform** | `Flutter` · `Dart` · `iOS (Xcode / TestFlight)` · `Android (Gradle / .aab)` · `macOS` |
+| **Masaüstü & Sistem** | `C#` · `.NET / WPF` · `Windows Executable Packaging` |
+| **Otomasyon & Script** | `Python` · `Veri İşleme & Masaüstü Otomasyon` · `CLI Araçları` |
+| **Backend & Veritabanı** | `Supabase` · `PostgreSQL` · `SQLite` · `REST API` |
+| **Mimari & Kalite** | `Riverpod` · `GoRouter` · `Repository Pattern` · `Unit & Integration Testing` · `Git` |
+
+---
+
+### 🧭 Çalışma Prensiplerim
+
+* **Temiz & Sürdürülebilir Mimari:** Katmanlı yapı (`core`, `data`, `features`), test edilebilir iş mantığı ve yeniden kullanılabilir bileşenler.
+* **Uçtan Uca Teslimat:** Yalnızca kod yazmak değil; mağaza görselleri, imzalama anahtarları, performans profillemesi ve canlı yayın takibi dahil tam ürün teslimi.
+* **Ölçülebilir Kalite:** Birim, widget ve entegrasyon testleriyle geriye dönük hata riskini en aza indiren geliştirme disiplini.

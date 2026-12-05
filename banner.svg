@@ -1,0 +1,42 @@
+<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="200" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="200" rx="14" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0" y="0" width="900" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Left decorative code/math motif -->
+  <circle cx="810" cy="100" r="64" fill="#38BDF8" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="810" cy="100" r="42" fill="#34D399" fill-opacity="0.06" stroke="#34D399" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="810" y="108" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26" font-weight="700">&lt;/&gt;</text>
+
+  <!-- Main Text -->
+  <text x="48" y="68" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5">Emre Can Ardıç</text>
+  <rect x="48" y="82" width="140" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <text x="48" y="114" fill="#38BDF8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="600">Mobile, Desktop &amp; Automation Developer  ·  Flutter · Python · C# .NET</text>
+  <text x="48" y="142" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">Eskişehir Osmangazi Üniversitesi  —  Matematik ve Bilgisayar Bilimleri (4. Sınıf)</text>
+
+  <!-- Bottom Pill Tags -->
+  <rect x="48" y="158" width="110" height="24" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="103" y="174" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">Eskişehir, TR</text>
+
+  <rect x="168" y="158" width="142" height="24" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="239" y="174" text-anchor="middle" fill="#34D399" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">App Store Published</text>
+
+  <rect x="320" y="158" width="160" height="24" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="400" y="174" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">Full-Stack &amp; Desktop</text>
+</svg>
