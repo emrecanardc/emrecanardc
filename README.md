@@ -18,13 +18,10 @@ Ağırlıklı olarak **Flutter**, **C# (.NET)** ve **Python** ile mobil, masaüs
 ### Geliştirdiğim Projeler
 
 * **[Sınıf360](https://apps.apple.com/ye/app/s%C4%B1n%C4%B1f360/id6805596430)** *(App Store'da Yayında)*  
-  Öğrenciler için hazırladığım, iOS, macOS ve Windows üzerinde çalışan eğitim ve sınav hazırlık uygulaması. Flutter arayüzü ve Supabase altyapısıyla geliştirildi; mağaza derleme ve yayın süreçleri aktif olarak tarafımdan yönetiliyor.
+  Okullar ve eğitim kurumlarındaki akıllı tahtalar için geliştirdiğim kilit güvenliği ve uzaktan yönetim sistemi. **Windows** tahta istemcisi (`C# .NET`), öğretmenlerin tahtaları yönettiği **mobil uygulama** (`Flutter` — iOS/Android) ve merkezi **web yönetim panelinden** (`Flutter Web`, `Supabase`) oluşuyor.
 
 * **Hesaplaş**  
   Ev arkadaşları ve apart/konut sakinleri için ortak gider, kira/aidat, bütçe ve abonelik takibi sağlayan mobil uygulama (`Flutter`, `Supabase`) ve masaüstü yönetim aracı (`C# .NET`).
-
-* **SmartBoardLock**  
-  Eğitim kurumlarındaki akıllı tahtalar için geliştirdiğim kilit güvenliği ve uzaktan yönetim sistemi. Masaüstü istemcisi (`C# .NET`), öğretmen kontrol uygulaması ve web panelinden (`Flutter`) oluşuyor.
 
 ---
 
