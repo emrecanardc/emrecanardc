@@ -70,9 +70,12 @@
 
 ---
 
-### 📬 İletişim / Contact
+### 📬 İletişim & Sosyal Medya / Contact & Socials
 
 <div align="center">
+  <a href="https://www.instagram.com/emrecanardc/">
+    <img src="https://img.shields.io/badge/Instagram-%40emrecanardc-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
   <a href="mailto:emrecanardc.dev@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-emrecanardc.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
