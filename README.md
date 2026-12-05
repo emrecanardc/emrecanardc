@@ -36,10 +36,6 @@
 * İlkokul, ortaokul, lise ve üniversite (AKTS) müfredatına yönelik çoklu platform eğitim ve sınav hazırlık uygulaması.
 * **Tech & Scope:** `Flutter` · `Supabase` · `iOS / macOS / Windows` · App Store Connect API otomatik dağıtım ve mağaza yönetimi.
 
-#### 📦 Stocado — *Kargo, Lojistik & Stok Yönetimi*
-* E-ticaret satıcıları ve lojistik operasyonları için kargo takibi, tarife hesaplama motoru ve sipariş yönetim platformu.
-* **Tech & Scope:** `Flutter` · `REST API` · Canlı API sözleşme doğrulaması ve otomatik QA/Performans test altyapısı.
-
 #### 🏠 Hesaplaş — *Konut, Apart & Ortak Finans Yönetimi*
 * Apartlar, öğrenci konutları ve ortak yaşam alanları için kira/aidat, ortak gider paylaşımı, bütçe ve abonelik takip uygulaması.
 * **Tech & Scope:** `Flutter` · `Supabase` · `C# .NET` masaüstü yönetim aracı ve gerçek zamanlı senkronizasyon.
